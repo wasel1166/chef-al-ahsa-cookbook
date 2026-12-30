@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شيف الأحساء: كُتيّب الطبخات الحساوية التفاعلي</title>
+  <meta name="description" content="الموقع التفاعلي الكامل لكُتيّب شيف الأحساء: 86 وصفة ومقطعاً تعليمياً، تصنيفات ذكية، حاسبة وزنيات دقيقة للكبسة والعصيدة، قائمة مشتريات، وروابط مشاهدة مباشرة على يوتيوب.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="العودة لأعلى الصفحة">
+        <span class="brand-mark" aria-hidden="true">ش</span>
+        <span class="brand-text">
+          <span class="brand-title">شيف الأحساء</span>
+          <span class="brand-sub">طبخات حساوية وموازين دقيقة</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#categories">الأقسام</a>
+        <a href="#recipes">الوصفات</a>
+        <a href="#calculator">حاسبة الوزنيات</a>
+        <a href="#rules">القواعد الذهبية</a>
+        <a href="#glossary">التعريفات</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="navFavBtn" aria-label="عرض الوصفات المفضلة">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span>المفضلة</span>
+          <span class="badge-count" id="navFavCount">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="openShopBtn" aria-label="فتح قائمة المشتريات">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+            <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+            <path d="m9 14 2 2 4-4"></path>
+          </svg>
+          <span>المشتريات</span>
+          <span class="badge-count" id="navShopCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">أطباق الأحساء الأصيلة بموازين دقيقة</h1>
+          <p class="hero-lead">مرجع تفاعلي كامل يجمع وصفات كُتيّب شيف الأحساء ودليل الكميات والوزنات في مكان واحد، مع تصنيف فوري وحاسبة مقادير وروابط مشاهدة مباشرة.</p>
+
+          <div class="hero-actions">
+            <a href="#recipes" class="btn btn-primary">تصفح الوصفات الـ 86</a>
+            <a href="#calculator" class="btn btn-secondary">حاسبة الوزنيات والمقادير</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="ملخص محتوى الكتيب">
+            <div class="metric-item">
+              <span class="metric-num">86</span>
+              <span class="metric-label">وصفة ومقطع تعليمي</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-num">65</span>
+              <span class="metric-label">وصفة طبخ وحلويات</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-num">13</span>
+              <span class="metric-label">مقطع وزنيات وحلول</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-num">8</span>
+              <span class="metric-label">وصفات شاي وقهوة</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="cover-frame">
+            <img src="assets/cover-main.jpg" alt="غلاف كتيب شيف الأحساء — أطباق حساوية متقنة" width="864" height="1152">
+          </div>
+          <a href="#calculator" class="cover-companion" aria-label="الانتقال إلى حاسبة الكميات والوزنات">
+            <img class="cover-companion-thumb" src="assets/cover-weights.jpg" alt="دليل طبخ الكميات والوزنيات" width="44" height="58">
+            <div>
+              <div class="cover-companion-title">دليل الكميات والوزنات</div>
+              <div class="cover-companion-sub">حاسبة تفاعلية مضبوطة بالجرام والجيلة</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Index -->
+    <section class="section section-tinted" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">فهرس أقسام الكُتيّب</h2>
+            <p class="section-desc">اختر أي قسم للانتقال مباشرة إلى وصفاته ومقاطعه المصنّفة.</p>
+          </div>
+        </div>
+        <div class="category-grid" id="categoryIndexGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Recipes Explorer -->
+    <section class="section" id="recipes">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">دليل الوصفات والمقاطع التفاعلي</h2>
+            <p class="section-desc">ابحث باسم الطبخة أو المكون أو البهار أو رقم الوصفة، أو صفّ النتائج حسب القسم والنوع.</p>
+          </div>
+        </div>
+
+        <div class="explorer-toolbar" role="search" aria-label="البحث والتصفية">
+          <div class="search-row">
+            <div class="search-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <label for="searchInput" class="sr-only">ابحث في الوصفات والمكونات</label>
+              <input type="search" id="searchInput" class="search-input" placeholder="ابحث عن كبسة، هريس، عصيدة، مكرونة، دبس، أو رقم الوصفة…" autocomplete="off">
+              <button type="button" id="searchClear" class="search-clear" aria-label="مسح البحث" hidden>×</button>
+            </div>
+
+            <div class="view-controls">
+              <div class="seg-group" role="group" aria-label="طريقة العرض">
+                <button type="button" class="seg-btn is-active" data-view="grid" id="viewGridBtn">بطاقات</button>
+                <button type="button" class="seg-btn" data-view="list" id="viewListBtn">قائمة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabs-scroll" id="categoryTabs" role="tablist" aria-label="تصنيفات الكتيب"></div>
+
+          <div class="tags-row" id="quickTagsRow">
+            <span class="tags-label">تصفية سريعة:</span>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="resultsCount">جاري تحميل الوصفات…</span>
+          <button type="button" id="resetFiltersBtn" class="reset-link" hidden>إعادة تعيين التصفية</button>
+        </div>
+
+        <div class="recipes-grid" id="recipesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Weights & Quantities Calculator -->
+    <section class="section section-tinted" id="calculator">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">حاسبة الوزنيات والمقادير الحساوية</h2>
+            <p class="section-desc">حسابات فورية مبنية على أرقام كُتيّب شيف الأحساء ودليل الكميات والوزنات للطبخ المنزلي والولائم.</p>
+          </div>
+        </div>
+
+        <div class="calc-layout">
+          <div class="calc-panel">
+            <div class="calc-tabs" role="tablist" aria-label="نوع الحاسبة">
+              <button type="button" class="calc-tab is-active" role="tab" aria-selected="true" data-calc="rice">الكبسة والرز البسمتي</button>
+              <button type="button" class="calc-tab" role="tab" aria-selected="false" data-calc="aseeda">العصيدة الحساوية</button>
+              <button type="button" class="calc-tab" role="tab" aria-selected="false" data-calc="converter">محوّل المكيال الحساوي</button>
+            </div>
+
+            <!-- Rice Calculator -->
+            <div class="calc-pane" id="pane-rice">
+              <div class="calc-controls">
+                <div class="field">
+                  <label class="field-label" for="riceMode">احسب بناءً على</label>
+                  <select id="riceMode" class="field-select">
+                    <option value="kg">وزن الرز (بالكيلو)</option>
+                    <option value="guests">عدد الأشخاص التقريبي</option>
+                    <option value="trays">عدد صواني التقديم</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field-label" for="riceAmount" id="riceAmountLabel">كمية الرز (كيلو)</label>
+                  <input type="number" id="riceAmount" class="field-input" value="10" min="0.5" max="100" step="0.5">
+                </div>
+                <div class="field range-wrap">
+                  <label class="field-label" for="riceTexture">قوام الرز ونوع الطبخ</label>
+                  <select id="riceTexture" class="field-select">
+                    <option value="1.5">نثري للكميات والولائم (1.5 لتر ماء / كيلو)</option>
+                    <option value="1.7">متوسط للكبسات الحمراء (1.7 لتر ماء / كيلو)</option>
+                    <option value="1.8">متلين للكميات (1.8 لتر ماء / كيلو)</option>
+                    <option value="2.0">كمية صغيرة (كيلو فأقل): 2 كوب ماء / كوب رز</option>
+                  </select>
+                </div>
+              </div>
+              <div class="calc-results" id="riceResults"></div>
+              <div class="calc-tip" id="riceTip"></div>
+            </div>
+
+            <!-- Aseeda Calculator -->
+            <div class="calc-pane" id="pane-aseeda" hidden>
+              <div class="calc-controls">
+                <div class="field">
+                  <label class="field-label" for="aseedaType">نوع العصيدة</label>
+                  <select id="aseedaType" class="field-select">
+                    <option value="dibs">عصيدة الدبس (قاعدة 2 : 4 : 6)</option>
+                    <option value="dates">عصيدة التمر المنزوع النوى</option>
+                  </select>
+                </div>
+                <div class="field" id="dibsUnitField">
+                  <label class="field-label" for="dibsUnit">أداة القياس</label>
+                  <select id="dibsUnit" class="field-select">
+                    <option value="بيالة">بيالة شاي (100 مل)</option>
+                    <option value="كوب">كوب معياري</option>
+                    <option value="جيلة">جيلة حساوية</option>
+                  </select>
+                </div>
+                <div class="field" id="dibsScaleField">
+                  <label class="field-label" for="dibsScale">عدد الدفعات (مضاعفات 2-4-6)</label>
+                  <input type="number" id="dibsScale" class="field-input" value="1" min="0.5" max="10" step="0.5">
+                </div>
+                <div class="field" id="dateWeightField" hidden>
+                  <label class="field-label" for="dateWeight">وزن التمر منزوع النوى (جرام)</label>
+                  <input type="number" id="dateWeight" class="field-input" value="1000" min="250" max="5000" step="50">
+                </div>
+                <div class="field" id="dateAgeField" hidden>
+                  <label class="field-label" for="dateAge">عمر التمر</label>
+                  <select id="dateAge" class="field-select">
+                    <option value="800">تمر السنة الجديدة (800 جم طحين / كيلو)</option>
+                    <option value="700">تمر العام الماضي (700 جم طحين / كيلو)</option>
+                    <option value="600">تمر عمره سنتان، يُصفّى (600 جم طحين / كيلو)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="calc-results" id="aseedaResults"></div>
+              <div class="calc-tip" id="aseedaTip"></div>
+            </div>
+
+            <!-- Heritage Unit Converter -->
+            <div class="calc-pane" id="pane-converter" hidden>
+              <div class="calc-controls">
+                <div class="field">
+                  <label class="field-label" for="convValue">القيمة</label>
+                  <input type="number" id="convValue" class="field-input" value="1" min="0.25" max="200" step="0.25">
+                </div>
+                <div class="field">
+                  <label class="field-label" for="convUnit">الوحدة</label>
+                  <select id="convUnit" class="field-select">
+                    <option value="kg">كيلو رز</option>
+                    <option value="jila">جيلة / كيلة / شيلة (علبة بوكرسي)</option>
+                    <option value="cup">كأس ماء سفري</option>
+                    <option value="biyala">بيالة شاي</option>
+                    <option value="tray">صينية تقديم مطاعم</option>
+                  </select>
+                </div>
+              </div>
+              <div class="calc-results" id="convResults"></div>
+              <div class="calc-tip">المعادلة المرجعية من الكُتيّب: 1 كيلو رز ≈ 3 جيلات (علبة زبدة بوكرسي) ≈ 6 كؤوس سفري ≈ 12 بيالة شاي، وصينية المطعم ≈ 2.5 إلى 3 جيلات (5 إلى 6 أشخاص).</div>
+            </div>
+          </div>
+
+          <aside class="calc-side-card">
+            <img src="assets/cover-weights.jpg" alt="غلاف دليل طبخ الكميات والوزنات — شيف الأحساء" width="1728" height="2304">
+            <div class="calc-side-caption">
+              <h3>مرجع المطبخ والمناسبات</h3>
+              <p>مستمد مباشرة من «دليل طبخ الكميات والوزنات» لشيف الأحساء لتكرار نفس النتيجة في كل دفعة.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Golden Rules -->
+    <section class="section" id="rules">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">القواعد الذهبية السبع لنجاح الوصفات</h2>
+            <p class="section-desc">خلاصة الشروحات التشغيلية لضبط القوام والملح والسلق وتفادي أخطاء المطبخ اليومية والأسر المنتجة.</p>
+          </div>
+        </div>
+        <div class="rules-grid" id="rulesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Glossary -->
+    <section class="section section-tinted" id="glossary">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">التعريفات والموازين المرجعية</h2>
+            <p class="section-desc">المصطلحات الحساوية التراثية المذكورة في خاتمة الكُتيّب وشرح استخدامها العملي.</p>
+          </div>
+        </div>
+        <div class="glossary-list" id="glossaryList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="dedication-box">
+        <h2 class="dedication-title">إهداء</h2>
+        <p id="dedicationPrayer"></p>
+        <p id="dedicationBody"></p>
+        <p id="dedicationClosing"></p>
+        <div class="dedication-sign">شيف الأحساء حسن — Chef-Al-Ahsa</div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>كُتيّب شيف الأحساء التفاعلي — جميع الوصفات والموازين والروابط منقولة بأمانة من الكُتيّبين المرفقين.</div>
+        <div class="footer-links">
+          <a href="#recipes">الوصفات (86)</a>
+          <a href="#calculator">حاسبة الوزنيات</a>
+          <a href="شيف الاحساء .. طبخات حساوية.pdf" target="_blank" rel="noopener">الكُتيّب الأصلي (PDF)</a>
+          <a href="شيف الاحساء الكميات والوزنات.pdf" target="_blank" rel="noopener">دليل الكميات (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Recipe Detail Modal -->
+  <div class="modal-backdrop" id="recipeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="recipe-meta-row" id="modalMeta"></div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-serving" id="modalServing"></p>
+        </div>
+        <button type="button" class="close-btn" id="modalCloseBtn" aria-label="إغلاق نافذة الوصفة">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-media" id="modalMedia">
+          <img id="modalThumb" src="assets/cover-main.jpg" alt="صورة الوصفة">
+          <div class="modal-media-overlay">
+            <a id="modalYoutubeOverlay" href="#" target="_blank" rel="noopener" class="btn btn-youtube btn-sm">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+              <span>مشاهدة الشرح على يوتيوب</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="ingredients-header">
+            <h3>المكونات والمقادير</h3>
+            <button type="button" class="btn btn-secondary btn-sm" id="addAllToShopBtn">إضافة الكل لقائمة المشتريات</button>
+          </div>
+          <ul class="checklist" id="modalIngredients" style="margin-top: 12px;"></ul>
+        </div>
+
+        <div class="modal-notes" id="modalNotes" hidden></div>
+
+        <div class="modal-actions">
+          <a id="modalYoutubeBtn" href="#" target="_blank" rel="noopener" class="btn btn-youtube btn-sm">مشاهدة على يوتيوب</a>
+          <button type="button" class="btn btn-primary btn-sm" id="modalFavBtn">حفظ في المفضلة</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="modalCopyBtn">نسخ الوصفة (واتساب)</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="modalPrintBtn">طباعة الوصفة</button>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button type="button" class="btn btn-secondary btn-sm" id="modalPrevBtn">الوصفة السابقة</button>
+        <span id="modalCounter" style="font-size: 0.86rem; color: var(--ink-muted); font-variant-numeric: tabular-nums;"></span>
+        <button type="button" class="btn btn-secondary btn-sm" id="modalNextBtn">الوصفة التالية</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping List Drawer -->
+  <div class="drawer-backdrop" id="shopBackdrop"></div>
+  <aside class="drawer-panel" id="shopDrawer" aria-label="قائمة المشتريات">
+    <div class="drawer-head">
+      <h2>قائمة المشتريات</h2>
+      <button type="button" class="close-btn" id="closeShopBtn" aria-label="إغلاق قائمة المشتريات">×</button>
+    </div>
+    <div class="drawer-body" id="shopListBody"></div>
+    <div class="drawer-foot">
+      <button type="button" class="btn btn-primary btn-sm" id="copyShopBtn">نسخ القائمة (واتساب)</button>
+      <button type="button" class="btn btn-secondary btn-sm" id="clearDoneShopBtn">مسح المنجز</button>
+      <button type="button" class="btn btn-secondary btn-sm" id="clearAllShopBtn">مسح الكل</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
